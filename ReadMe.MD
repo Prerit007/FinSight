@@ -39,34 +39,12 @@ FinSight AI transforms unstructured market data—**concall transcripts, filings
 
 ---
 
-## ⚙️ Tech Stack  
-
-**Languages:** Python • JavaScript • SQL  
-**AI/NLP:** Llama 3 / GPT • FinBERT • Hugging Face Transformers  
-**Quant/ML:** Scikit-learn • PyTorch • Backtrader • QuantStats  
-**Databases:** PostgreSQL • MongoDB • Pinecone (Vector DB)  
-**Automation/Agents:** LangChain • AutoGen • CrewAI  
-**Frontend:** Streamlit • React • Plotly Dash  
-**Deployment:** AWS • Render • GCP  
-
----
-
-## 🧭 Roadmap  
-
-- [ ] Predictive macro-rotation models  
-- [ ] Personalized learning layer (“Know Your Portfolio”)  
-- [ ] Open API for fintech integrations  
-- [ ] Real-time market signal streaming  
-
----
-
 ## 👤 Author  
 
 **Prerit Gupta**  
-*AI/ML Engineer | Financial Market Analyst*  
-Building transparent, insight-driven systems that bridge **AI × Finance × Investing**  
+*AI/ML Engineer*  
 
-📫 Reach out: [LinkedIn](https://linkedin.com/in/) • [Email](mailto:)
+📫 Reach out: [LinkedIn](https://linkedin.com/in/preritg7) • [Email](mailto:prerit.work.007@gmail.com)
 
 ---
 
